@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1772841193610,
+    "username": "admin",
+    "password": "$2b$10$L08u5N8YHjT/lu6wmspSjemYcC.banqELG0SkOlF5EE1j8hVzFnP.",
+    "createdAt": "2026-03-06T23:53:13.610Z"
+  },
+  {
+    "id": 1772841920802,
+    "username": "razan",
+    "password": "$2b$10$dcSO/sRO/VEB08OahfUreenWFpUuToilwRm1K6Bl9CRFaCyt7JHlS",
+    "createdAt": "2026-03-07T00:05:20.802Z"
+  }
+]
